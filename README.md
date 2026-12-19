@@ -22,7 +22,7 @@
 name: Maurício Caminha
 located_in: Porto Alegre, Brazil
 current_job: Full Stack Software Developer
-company: SysMap Solutions
+company:
 
 education:
   [
